@@ -841,3 +841,38 @@ def test_executor_saves_rotated_write_token_and_guards_unmerged_ledger_branches(
     wf = (REPO / ".github/workflows/executor.yml").read_text()
     assert "ETSY_ROTATED_REFRESH_FILE" in wf and "gh secret set ETSY_WRITE_REFRESH_TOKEN" in wf
     assert "has no pull request yet" in wf
+
+
+# ---------------------------------------------------------------- etsy_update_taxonomy
+@responses.activate
+def test_update_taxonomy_changes_only_the_category(repo):
+    state = {"tax": 12476}
+
+    def listing(req):
+        return 200, {}, json.dumps({"listing_id": 2001, "state": "active", "taxonomy_id": state["tax"]})
+
+    def patch(req):
+        from urllib.parse import parse_qs
+        form = parse_qs(req.body)
+        assert set(form) == {"taxonomy_id"}          # nothing else is sent
+        state["tax"] = int(form["taxonomy_id"][0])
+        return 200, {}, "{}"
+
+    responses.add_callback(responses.GET, f"{ETSY_BASE}/listings/2001", callback=listing)
+    responses.add_callback(responses.PATCH, f"{ETSY_BASE}/shops/{SHOP}/listings/2001", callback=patch)
+    out = execute(repo, write_manifest(repo, [("etsy_update_taxonomy", "party-games", {
+        "listing_id": 2001, "taxonomy_id": 1350, "reason": "party game filed under planner templates"})]))
+    assert out["ops"][0]["status"] == "ok"
+    assert out["ops"][0]["readback"] == {"taxonomy_id": 1350, "taxonomy_id_before": 12476,
+                                         "state": "active", "state_before": "active"}
+
+
+@responses.activate
+def test_update_listing_can_move_category_with_the_content(repo):
+    write_metrics(repo, [metrics_row()])
+    mock_update_flow()
+    path = write_manifest(repo, [("etsy_update_listing", "party-games", update_payload(repo, taxonomy_id=1350))])
+    with pytest.raises(runner.UnknownState):   # the mock listing does not echo a taxonomy, so read-back must fail
+        execute(repo, path)
+    sent = [c for c in responses.calls if c.request.method == "PATCH"][0].request.body
+    assert "taxonomy_id=1350" in sent

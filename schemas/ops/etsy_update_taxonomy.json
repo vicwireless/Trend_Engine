@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "etsy_update_taxonomy",
+  "type": "object",
+  "properties": {
+    "listing_id": {
+      "type": "integer"
+    },
+    "taxonomy_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "listing_id",
+    "taxonomy_id",
+    "reason"
+  ],
+  "additionalProperties": false
+}
