@@ -1,0 +1,104 @@
+{
+  "ppi": 300,
+  "files": [
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-love-coupons/valentine-love-coupons-us-letter.pdf",
+      "pages": 6,
+      "pdf_mb": 0.37,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-love-coupons/valentine-love-coupons-a4.pdf",
+      "pages": 6,
+      "pdf_mb": 0.36,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-classroom-cards/valentine-classroom-cards-us-letter.pdf",
+      "pages": 8,
+      "pdf_mb": 0.51,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-classroom-cards/valentine-classroom-cards-a4.pdf",
+      "pages": 8,
+      "pdf_mb": 0.49,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-bingo/valentine-bingo-us-letter.pdf",
+      "pages": 18,
+      "pdf_mb": 0.96,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-bingo/valentine-bingo-a4.pdf",
+      "pages": 18,
+      "pdf_mb": 0.97,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-word-games/valentine-word-games-us-letter.pdf",
+      "pages": 9,
+      "pdf_mb": 0.57,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-word-games/valentine-word-games-a4.pdf",
+      "pages": 9,
+      "pdf_mb": 0.57,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/couples-conversation-cards/couples-conversation-cards-us-letter.pdf",
+      "pages": 8,
+      "pdf_mb": 0.41,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/couples-conversation-cards/couples-conversation-cards-a4.pdf",
+      "pages": 8,
+      "pdf_mb": 0.4,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-scavenger-hunt/valentine-scavenger-hunt-us-letter.pdf",
+      "pages": 4,
+      "pdf_mb": 0.33,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/valentine-scavenger-hunt/valentine-scavenger-hunt-a4.pdf",
+      "pages": 4,
+      "pdf_mb": 0.32,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/kids-valentine-party-bundle/kids-valentine-party-bundle-us-letter.pdf",
+      "pages": 40,
+      "pdf_mb": 2.06,
+      "passed": true,
+      "failures": []
+    },
+    {
+      "file": "assets/digital/2026-12-16-valentines/kids-valentine-party-bundle/kids-valentine-party-bundle-a4.pdf",
+      "pages": 40,
+      "pdf_mb": 2.05,
+      "passed": true,
+      "failures": []
+    }
+  ],
+  "passed": true
+}

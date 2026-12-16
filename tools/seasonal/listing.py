@@ -26,7 +26,8 @@ GRAIN = ("url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' 
          "<rect width='300' height='300' filter='url(%23n)'/></svg>\")")
 ICONSETS = {"thanksgiving": ["turkey", "pumpkin", "leaf", "pie", "acorn", "corn"],
             "christmas": ["tree", "gift", "candy cane", "star", "bell", "holly"],
-            "nye": ["glass", "clock", "firework", "balloon", "party hat", "confetti"]}
+            "nye": ["glass", "clock", "firework", "balloon", "party hat", "confetti"],
+            "valentine": ["heart", "love letter", "rose", "cupcake", "lollipop", "arrow heart"]}
 
 
 def css() -> str:
@@ -140,7 +141,7 @@ IMAGES = [("01-hero", img_hero, "{hero} printable, cover and sample pages fanned
           ("03-close-up", img_close, "Close-up of two sample pages from the {hero} printable"),
           ("04-how-it-works", img_how, "How it works: download the PDFs, print on Letter or A4, then play"),
           ("05-details", img_details, "Details for the {hero} printable: page count, two PDF sizes, instant download")]
-COLOR = {"thanksgiving": "olive green", "christmas": "deep green", "nye": "navy"}
+COLOR = {"thanksgiving": "olive green", "christmas": "deep green", "nye": "navy", "valentine": "berry red"}
 
 
 # ---------------------------------------------------------------- pins (500x750 @2x)
@@ -169,7 +170,7 @@ def pin_b(c, pv):
 
 def pin_copy(key: str, c: dict, v: int) -> dict:
     hero = c["hero"]
-    occasion = {"thanksgiving": "Thanksgiving dinner", "christmas": "Christmas party", "nye": "New Year's Eve party"}[c["palette"]]
+    occasion = {"thanksgiving": "Thanksgiving dinner", "christmas": "Christmas party", "nye": "New Year's Eve party", "valentine": "Valentine's Day"}[c["palette"]]
     if v == 0:
         title = f"{hero}: printable for your {occasion}"
         desc = (f"{c['intro']} Instant download in US Letter and A4, so you can print it today. "

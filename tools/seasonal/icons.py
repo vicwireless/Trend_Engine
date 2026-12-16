@@ -95,3 +95,32 @@ XMAS_BINGO = ["tree", "star", "gift", "bell", "candy cane", "snowflake", "stocki
               "wreath", "holly", "gingerbread", "snowman", "santa hat", "cookie", "cocoa", "light bulb", "sled",
               "scarf", "snow globe", "bow", "card", "pinecone", "moon", "house", "heart", "reindeer", "sleigh",
               "drum", "boot", "pie"]
+
+# ---------------- Valentine's (added 2026-12-16). Same rules: drawn here, no third-party art.
+ICONS.update({
+    "rose": _l("M50 54 V94", A, 6) + _p("M50 76 C36 70 30 60 34 52 C42 56 48 64 50 76 Z M50 80 C64 74 70 64 66 56 C58 60 52 68 50 80 Z", A)
+            + _c(50, 34, 26, B) + _l("M38 30 C42 20 58 20 62 30 C64 40 54 46 48 40 C44 36 48 30 54 32", P, 3.5),
+    "cupcake": _p("M24 52 H76 L68 92 H32 Z", C) + _l("M38 56 L40 88 M50 56 V88 M62 56 L60 88", P, 3) + _p("M22 52 C18 34 34 30 36 30 C38 16 62 16 64 30 C68 30 82 34 78 52 Z", B) + _c(50, 14, 7, A),
+    "lollipop": _l("M50 58 V96", D, 5) + _c(50, 36, 28, B) + _l("M50 36 C50 26 62 26 62 36 C62 48 40 50 38 36 C36 20 62 14 70 32", P, 4),
+    "arrow heart": _p("M50 80 C16 56 14 26 34 22 C43 20 48 27 50 32 C52 27 57 20 66 22 C86 26 84 56 50 80 Z", B) + _l("M10 78 L90 22 M90 22 L74 22 M90 22 L86 38 M10 78 L12 64 M10 78 L24 80", D, 5),
+    "ring": f'<circle cx="50" cy="62" r="26" fill="none" stroke="{C}" stroke-width="9"/>' + _p("M50 8 L66 22 L50 40 L34 22 Z", B) + _l("M34 22 H66", P, 3),
+    "chocolates": _p("M50 90 C10 62 8 28 32 24 C42 22 48 30 50 36 C52 30 58 22 68 24 C92 28 90 62 50 90 Z", B) + _c(36, 44, 8, D) + _c(62, 44, 8, D) + _c(49, 62, 8, D) + _c(36, 44, 3, C) + _c(62, 44, 3, C) + _c(49, 62, 3, C),
+    "bee": f'<ellipse cx="38" cy="32" rx="16" ry="11" fill="{P}" stroke="{D}" stroke-width="3"/><ellipse cx="64" cy="32" rx="16" ry="11" fill="{P}" stroke="{D}" stroke-width="3"/><ellipse cx="50" cy="58" rx="30" ry="22" fill="{C}"/>'
+           + _l("M40 38 V78 M56 37 V79", D, 7) + _c(26, 56, 3, D) + _l("M80 58 L92 58", D, 4),
+    "bird": _p("M20 60 C20 36 44 26 62 36 C74 42 78 56 70 68 C60 82 30 82 20 60 Z", A) + _p("M62 36 C70 28 82 30 86 38 C80 44 72 46 66 44 Z", A) + _p("M86 38 L96 42 L86 46 Z", C) + _c(78, 37, 2.5, P) + _p("M34 52 C44 46 58 50 60 62 C50 68 38 64 34 52 Z", B) + _l("M40 80 V92 M54 80 V92", D, 4),
+    "key": f'<circle cx="30" cy="34" r="18" fill="none" stroke="{C}" stroke-width="9"/>' + _l("M42 46 L84 88 M70 74 L80 64 M78 82 L86 74", C, 9),
+    "lock": _l("M32 48 V32 C32 10 68 10 68 32 V48", D, 9) + _r(20, 46, 60, 46, B, 8) + _p("M50 60 C44 52 36 62 50 74 C64 62 56 52 50 60 Z", P),
+    "butterfly": _p("M50 50 C30 14 4 22 12 46 C16 58 34 58 50 50 Z M50 50 C70 14 96 22 88 46 C84 58 66 58 50 50 Z", B) + _p("M50 52 C34 54 20 70 30 84 C40 92 48 72 50 52 Z M50 52 C66 54 80 70 70 84 C60 92 52 72 50 52 Z", C) + _l("M50 30 V84", D, 5) + _l("M50 30 L42 16 M50 30 L58 16", D, 3),
+    "strawberry": _p("M22 36 C22 18 78 18 78 36 C78 64 58 86 50 92 C42 86 22 64 22 36 Z", B) + _p("M50 26 L30 14 L40 28 L22 30 L44 36 L50 44 L56 36 L78 30 L60 28 L70 14 Z", A) + _c(38, 50, 2.5, P) + _c(52, 46, 2.5, P) + _c(62, 54, 2.5, P) + _c(46, 62, 2.5, P) + _c(56, 70, 2.5, P),
+    "cherries": _l("M34 64 C36 36 52 20 74 12 M68 60 C66 38 68 24 74 12", A, 4) + _c(32, 72, 18, B) + _c(68, 70, 18, B) + _p("M74 12 C84 8 94 14 92 24 C82 26 76 20 74 12 Z", A) + _c(26, 66, 4, P) + _c(62, 64, 4, P),
+    "ice cream": _p("M28 46 H72 L50 96 Z", C) + _l("M36 54 L56 84 M64 54 L44 84", P, 3) + _c(50, 32, 24, B) + _c(42, 24, 4, P),
+    "crown": _p("M12 76 L8 30 L32 50 L50 20 L68 50 L92 30 L88 76 Z", C) + _r(12, 76, 76, 12, D, 3) + _c(50, 60, 6, B) + _c(8, 28, 5, B) + _c(92, 28, 5, B) + _c(50, 18, 5, B),
+    "rainbow": f'<path d="M10 78 A40 40 0 0 1 90 78" fill="none" stroke="{B}" stroke-width="10"/><path d="M22 78 A28 28 0 0 1 78 78" fill="none" stroke="{C}" stroke-width="10"/><path d="M34 78 A16 16 0 0 1 66 78" fill="none" stroke="{A}" stroke-width="10"/>' + _c(14, 80, 10, P) + _c(86, 80, 10, P),
+    "flower": "".join(_c(50 + 24 * dx, 50 + 24 * dy, 17, B) for dx, dy in ((0, -1), (0.95, -0.31), (0.59, 0.81), (-0.59, 0.81), (-0.95, -0.31))) + _c(50, 50, 15, C),
+    "sun": _c(50, 50, 24, C) + _l("M50 8 V18 M50 82 V92 M8 50 H18 M82 50 H92 M20 20 L27 27 M73 73 L80 80 M20 80 L27 73 M73 27 L80 20", C, 6),
+    "love letter": _r(10, 30, 80, 54, P, 4, f'stroke="{D}" stroke-width="3.5"') + _l("M12 34 L50 62 L88 34", D, 3.5) + _p("M50 34 C40 20 26 34 50 52 C74 34 60 20 50 34 Z", B),
+    "kite": _p("M50 6 L80 40 L50 74 L20 40 Z", B) + _l("M50 6 V74 M20 40 H80", P, 3) + _l("M50 74 C44 82 58 86 50 96", D, 3.5),
+})
+VALENTINE_BINGO = ["heart", "love letter", "rose", "cupcake", "lollipop", "arrow heart", "ring", "chocolates", "bee", "bird",
+                   "key", "lock", "butterfly", "strawberry", "cherries", "ice cream", "crown", "rainbow", "flower", "sun",
+                   "kite", "balloon", "bow", "star", "cookie", "cocoa", "candle", "moon", "gift", "apple"]

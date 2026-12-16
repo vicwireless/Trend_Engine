@@ -12,6 +12,7 @@ PALETTES = {
     "thanksgiving": {"a": "#566b3a", "b": "#b4532a", "c": "#d99a2b", "d": "#3a2c22", "p": "#fbf5e8", "label": "Thanksgiving"},
     "christmas": {"a": "#1f5a44", "b": "#b3312c", "c": "#d9a441", "d": "#2b2a28", "p": "#fbf6ea", "label": "Christmas"},
     "nye": {"a": "#1d2a4d", "b": "#a8405f", "c": "#c9982f", "d": "#1a1a24", "p": "#faf6ee", "label": "New Year's Eve"},
+    "valentine": {"a": "#8a2846", "b": "#b5363a", "c": "#e59aa6", "d": "#3a2430", "p": "#fdf3f1", "label": "Valentine's Day"},
 }
 SHOP = "LMCGrows"
 e = html.escape
