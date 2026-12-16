@@ -1,0 +1,38 @@
+# IP screen for the Valentine's Day 2027 range (docs/ip-screen.md). Written by the engine.
+#
+# METHOD: unlike the November screen (mirror sites only), the trademark check here is a live query of the
+# USPTO trademark register through the Firecrawl "uspto-gov intellectual-property/trademark_search" tool,
+# run 2026-12-16, read for live (registered or pending) marks in classes 009, 016 and 028.
+# Limits: an exact-phrase and close-variant search, not a legal clearance opinion; design marks and
+# common-law (unregistered) rights are not covered. Any live mark for card games, party games, stickers or
+# paper goods that contains the phrase = veto.
+checked_at: '2026-12-16T03:00:00+00:00'
+checked_by: claude
+method: live USPTO register search (primary); config/blocklist.yaml (automatic, 0 hits); manual read of every page, title, tag and pin
+classes_considered: ['009', '016', '028']
+vetoed:
+  - term: DATE NIGHT
+    result: veto
+    evidence: '14 live class 028 card-game marks contain the phrase, including registered DATE NIGHT IDEAS, DATE NIGHT WITH A QUESTION and DATE NIGHT ACTIVITIES (USPTO, 2026-12-16).'
+    action: 'Product renamed from "Date Night Conversation Cards" to "Couples Conversation Cards" (sub-line "48 questions for two"). Phrase removed from every title, tag, description, page, image and pin; one question reworded. Added to config/blocklist.yaml. Assets rebuilt and re-checked: 0 occurrences in the PDFs.'
+  - term: BEE MINE
+    result: veto
+    evidence: 'HONEY BEE MINE is registered for stickers (class 016) and clothing (class 025) (USPTO, 2026-12-16). Close enough to a printed card line to count as doubt; doubt = veto.'
+    action: 'Classroom card line replaced with "You''re the bee''s knees!" (a common idiom). Added to config/blocklist.yaml.'
+  - term: FRIENDSGIVING (re-check of the November veto)
+    result: veto confirmed
+    evidence: 'Live application serial 97392518, class 028 party games (USPTO, 2026-12-16).'
+    action: 'Stays on the blocklist. Not used in this range.'
+kept:
+  - {term: LOVE COUPONS, result: pass, evidence: '0 live marks in 009/016/028 (USPTO, 2026-12-16). Descriptive product name used by many sellers.'}
+  - {term: VALENTINE BINGO, result: pass, evidence: '0 live marks in 009/016/028 (USPTO, 2026-12-16). "Bingo" is generic.'}
+  - {term: CLASSROOM VALENTINES, result: pass, evidence: '0 live marks in 009/016/028 (USPTO, 2026-12-16).'}
+  - {term: COUPLES CONVERSATION CARDS, result: pass, evidence: '0 live marks in 009/016/028 (USPTO, 2026-12-16). Plain descriptive wording.'}
+  - {term: QUESTIONS FOR TWO, result: pass, evidence: '0 live marks in 009/016/028 (USPTO, 2026-12-16).'}
+not_searched:
+  - 'Generic category words (word search, word scramble, scavenger hunt, treasure hunt, party bundle) and the short card greetings were read by hand, not searched one by one. They are ordinary descriptive phrases; none names a brand, character, show, song or person.'
+provenance:
+  text: 'All questions, coupons, card lines, clues and word lists were written for this range by the engine (ai_assisted=true). No quotes, lyrics or attributed sayings.'
+  art: 'All icons are original SVG drawn in code (tools/seasonal/icons.py). No stock art, no AI image generator, no characters.'
+  fonts: 'Fraunces, DM Sans, Caveat (SIL Open Font License), in assets/fonts/.'
+marketplace_evidence: 'data/signals/2026-12-16/etsy-search-valentines.json (Etsy search pages read through Firecrawl; estimates, not Etsy data). Used for price and format only; no competitor wording or layout copied.'

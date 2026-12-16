@@ -1,0 +1,857 @@
+# PENDING, NOT EXECUTABLE. Kept outside releases/ on purpose (anything under releases/ is run by the executor).
+#
+# Why it is not in releases/ (2026-12-16): preflight stops on the monthly spend commitment cap.
+#   committed today  $310.00  (Etsy Ads 30 x $10/day = $300, Etsy Plus $10)
+#   this release     +  $1.40  (7 new listings x $0.20, charged when the owner publishes each draft)
+#   total            $311.40  against monthly_spend_commitment_cap_usd = 310
+# CLAUDE.md rule 11: only the owner can raise the cap or free room under it. The engine did not change the
+# cap or the spend check. Owner options are listed in reports/daily/2026-12-16-status.md.
+# Once there is room: move this file to releases/ in a PR; everything else in preflight already passes
+# (schema, file hashes, blocklist, disclosure sentence, margin floor, cost snapshot age, listing ceilings).
+# Cost snapshots are dated 2026-12-16 and expire 2026-12-30; re-fetch them if this is moved later than that.
+manifest_id: 2026-12-16-valentines
+created_at: '2026-12-16T02:13:43Z'
+created_by: claude
+summary: 'Valentine''s Day 2027: 7 NEW draft listings (6 printables and 1 bundle) in the Party Games and Templates categories.
+  Drafts only: the owner ticks ''With an AI generator'' in each listing''s editor and publishes it. Listing fees $1.40 once
+  published.'
+owner_minutes_estimate: 15
+ops:
+- op: etsy_create_digital_listing
+  niche: valentines-printables
+  payload:
+    title: Love Coupons Printable, Coupon Book for Him or Her, Valentines Day Gift, Anniversary Gift
+    description: 'A gift that costs almost nothing and gets used all year: 36 ready-made love coupons, from breakfast in bed
+      to a phone-free dinner, plus blanks to write your own and three booklet covers.
+
+
+      WHAT YOU GET
+
+      • 36 ready-made love coupons (12 per page)
+
+      • 12 blank coupons to write your own
+
+      • 3 booklet covers
+
+      • Family-friendly wording
+
+      • 6 pages in each size
+
+      • 2 PDF files: US Letter (8.5 x 11 in) and A4
+
+
+      HOW IT WORKS
+
+      1. Buy and download the PDFs from your Etsy account (Purchases and reviews), or from the email Etsy sends you.
+
+      2. Print at home, at the library or at a copy shop. Regular paper works; cardstock is nicer for cards.
+
+      3. Cut where there are dashed lines. Print as many copies as your own class or family needs.
+
+
+      PLEASE NOTE
+
+      This is a digital download. Nothing will be shipped. Colors may vary slightly by printer. For personal, classroom and
+      single-office use; please don''t resell or share the files. Designed by the seller with AI-assisted tools (code-generated
+      layout); see shop policies.'
+    tags:
+    - love coupons
+    - coupon book
+    - valentines gift him
+    - valentines gift her
+    - printable coupons
+    - anniversary gift
+    - gift for boyfriend
+    - gift for husband
+    - gift for wife
+    - last minute gift
+    - love coupon book
+    - romantic gift
+    - instant download
+    taxonomy_id: 1874
+    who_made: i_did
+    when_made: '2020_2026'
+    ai_assisted: true
+    price_usd: 3.49
+    cost_snapshot: data/costs/2026-12-16-products.json
+    cost_key: digital
+  payload_sha256: bc8f29accdbcfd0241a3842267bff73d8030955714f4312106557e7b4a4543fb
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[0].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-love-coupons/valentine-love-coupons-us-letter.pdf
+    file_sha256: a7c7d1ba287c1f8203b17b833b3cfd05150ba84c4693fc82e5d8fcd1f238da06
+    name: valentine-love-coupons-us-letter.pdf
+  payload_sha256: 463e17e074aef8a6105c5744908f2165b67e27d20e0a7659a652c63f095f0d60
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[0].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-love-coupons/valentine-love-coupons-a4.pdf
+    file_sha256: bb458837b40f8ac0355df35b7b878b64d5f50cd5ee0c067426d1082e01b58273
+    name: valentine-love-coupons-a4.pdf
+  payload_sha256: fb345cd6482b21ffa8d92552858b8d1e5355c5f4609ff599e82c9fde99bb7f3f
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[0].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-love-coupons/images/valentine-love-coupons-01-hero.jpg
+    file_sha256: bd6a4b523a5ed2dba055c07a79fafc2f2f9244d2891b4d5d9b795aea27693f29
+    rank: 1
+    alt_text: Love Coupons printable, cover and sample pages fanned out on a berry red background
+  payload_sha256: cbe27cc7783a3d0aceac8c34ba02b5f768a0a942cbaee0dbe7aa024cc3a87ea5
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[0].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-love-coupons/images/valentine-love-coupons-02-whats-inside.jpg
+    file_sha256: 0a4ea6ca0564bac1614f42f5251217b2db541e1832d7f3c37bfa4d16046fc514
+    rank: 2
+    alt_text: 'What you get with the Love Coupons printable: page previews and a checklist of contents'
+  payload_sha256: 35c7ebd1e12c1b89299390cfa4f9be7cc20d8ff216c3a64eefc9c6582b6449b2
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[0].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-love-coupons/images/valentine-love-coupons-03-close-up.jpg
+    file_sha256: b6137fb39cca09f46e5780fda430ae282c14768f6231efb993e66074516962b5
+    rank: 3
+    alt_text: Close-up of two sample pages from the Love Coupons printable
+  payload_sha256: 052c57f2d46b40f123eca0066981246c1d131d06b13e67cf6b9f9a67aa89856e
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[0].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-love-coupons/images/valentine-love-coupons-04-how-it-works.jpg
+    file_sha256: 8ac6c2efa0ed65c6eb1ef56127db9ad3dfc76a91f3e6f2279cd6747829857a13
+    rank: 4
+    alt_text: 'How it works: download the PDFs, print on Letter or A4, then play'
+  payload_sha256: e522a3af1244fe782dcd02a4504e18e812cdd2f078885493876867bcb8d94b12
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[0].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-love-coupons/images/valentine-love-coupons-05-details.jpg
+    file_sha256: ee99a55155fa54fb29bd8e546d56199eaaa5956e9c624b474200bcf948fb169f
+    rank: 5
+    alt_text: 'Details for the Love Coupons printable: page count, two PDF sizes, instant download'
+  payload_sha256: 2d3faffa36afb5865904d70954b8a4f834a1c8ed6f091a4f7768b9908abc3ef6
+- op: etsy_create_digital_listing
+  niche: valentines-printables
+  payload:
+    title: Classroom Valentine Cards Printable, Kids Valentines for School, 48 Cards, Non Candy Exchange
+    description: 'Forty-eight friendly valentine cards for the class exchange, in 24 hand-drawn-style designs with kind, punny
+      messages that suit every classmate. No candy needed.
+
+
+      WHAT YOU GET
+
+      • 48 valentine cards (24 designs, each twice)
+
+      • 8 blank cards for your own message
+
+      • To and From lines on every card
+
+      • 8 cards per page, easy straight cuts
+
+      • 8 pages in each size
+
+      • 2 PDF files: US Letter (8.5 x 11 in) and A4
+
+
+      HOW IT WORKS
+
+      1. Buy and download the PDFs from your Etsy account (Purchases and reviews), or from the email Etsy sends you.
+
+      2. Print at home, at the library or at a copy shop. Regular paper works; cardstock is nicer for cards.
+
+      3. Cut where there are dashed lines. Print as many copies as your own class or family needs.
+
+
+      PLEASE NOTE
+
+      This is a digital download. Nothing will be shipped. Colors may vary slightly by printer. For personal, classroom and
+      single-office use; please don''t resell or share the files. Designed by the seller with AI-assisted tools (code-generated
+      layout); see shop policies.'
+    tags:
+    - classroom valentines
+    - kids valentine cards
+    - printable valentines
+    - school valentines
+    - valentine exchange
+    - non candy valentine
+    - valentines for class
+    - preschool valentine
+    - valentine cards kids
+    - punny valentines
+    - daycare valentines
+    - valentines day cards
+    - instant download
+    taxonomy_id: 1874
+    who_made: i_did
+    when_made: '2020_2026'
+    ai_assisted: true
+    price_usd: 2.99
+    cost_snapshot: data/costs/2026-12-16-products.json
+    cost_key: digital
+  payload_sha256: d21efc9a01e9054c81659327664ad8e770bdb70802ebf6b695a1536d5292841d
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[8].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-classroom-cards/valentine-classroom-cards-us-letter.pdf
+    file_sha256: 7c0721a2fb9ff93ba908e3b318476f499ea96ce0b83d26a7eee76b8b9dc66729
+    name: valentine-classroom-cards-us-letter.pdf
+  payload_sha256: a3ba1e3c64052c346ea333bb797b80aca0849378907641eef79d58b797005eb0
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[8].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-classroom-cards/valentine-classroom-cards-a4.pdf
+    file_sha256: d9dbed0333e1fcf9535cda57a2316b3e9ab1d38a6aa33a48df8bb2624b990667
+    name: valentine-classroom-cards-a4.pdf
+  payload_sha256: 7b836140d94569e8bed2b41256b03f50b82022eb9feb81c06bd371f05a2e0a9a
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[8].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-classroom-cards/images/valentine-classroom-cards-01-hero.jpg
+    file_sha256: 3dbc38b148b0eaa0c7a7be1b2231a9fc1697ed259b1d5fee4c12dc81b581dfd1
+    rank: 1
+    alt_text: Classroom Valentines printable, cover and sample pages fanned out on a berry red background
+  payload_sha256: d8d3a2c626911b34b7806288b72ef88adb9b7e84b6c00e13f4810cdf49b920e7
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[8].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-classroom-cards/images/valentine-classroom-cards-02-whats-inside.jpg
+    file_sha256: f0651097779d15eadfe03b0490988bb84e54d5cac9cbcd8f1aae913e1754a87e
+    rank: 2
+    alt_text: 'What you get with the Classroom Valentines printable: page previews and a checklist of contents'
+  payload_sha256: 6fd829a9117593bbe92ba8c53df8989f3ee38b46d35ef261223bd38dca9eb51f
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[8].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-classroom-cards/images/valentine-classroom-cards-03-close-up.jpg
+    file_sha256: 052807f42e3dee136af530517f780865473bedc8cddbbd9f70113f4395123c83
+    rank: 3
+    alt_text: Close-up of two sample pages from the Classroom Valentines printable
+  payload_sha256: 96064bc1a8d67cd9b49b628fe6a50ba48a956f6c8def34db47bef58b0ffa6721
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[8].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-classroom-cards/images/valentine-classroom-cards-04-how-it-works.jpg
+    file_sha256: 8ac6c2efa0ed65c6eb1ef56127db9ad3dfc76a91f3e6f2279cd6747829857a13
+    rank: 4
+    alt_text: 'How it works: download the PDFs, print on Letter or A4, then play'
+  payload_sha256: 9a70fb910c0d2c1ceda41d8c6fc7e21257bbf818143584ea95967fc01059d9e9
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[8].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-classroom-cards/images/valentine-classroom-cards-05-details.jpg
+    file_sha256: 2b41e68940f6a515fd82c86c7321e3e2f89524ad1db131fd7b30512972592449
+    rank: 5
+    alt_text: 'Details for the Classroom Valentines printable: page count, two PDF sizes, instant download'
+  payload_sha256: 977aac559cae13677331904485624249f03f96d782f8adf1a8d1c7963be919df
+- op: etsy_create_digital_listing
+  niche: valentines-printables
+  payload:
+    title: Valentine Bingo Printable, 30 Picture Cards, Kids Classroom Party Game, Valentines Day Bingo
+    description: 'Thirty different picture bingo cards with sweet, hand-drawn-style icons. No reading needed, so it works
+      for preschool, the class party and family night.
+
+
+      WHAT YOU GET
+
+      • 30 unique bingo cards (2 per page)
+
+      • 30 picture calling cards
+
+      • How-to-play page
+
+      • 18 pages in each size
+
+      • 2 PDF files: US Letter (8.5 x 11 in) and A4
+
+
+      HOW IT WORKS
+
+      1. Buy and download the PDFs from your Etsy account (Purchases and reviews), or from the email Etsy sends you.
+
+      2. Print at home, at the library or at a copy shop. Regular paper works; cardstock is nicer for cards.
+
+      3. Cut where there are dashed lines. Print as many copies as your own class or family needs.
+
+
+      PLEASE NOTE
+
+      This is a digital download. Nothing will be shipped. Colors may vary slightly by printer. For personal, classroom and
+      single-office use; please don''t resell or share the files. Designed by the seller with AI-assisted tools (code-generated
+      layout); see shop policies.'
+    tags:
+    - valentine bingo
+    - valentines day bingo
+    - classroom party game
+    - kids valentine game
+    - bingo cards print
+    - valentine party game
+    - picture bingo
+    - preschool valentine
+    - school party game
+    - 30 bingo cards
+    - valentines printable
+    - valentine games kid
+    - instant download
+    taxonomy_id: 1350
+    who_made: i_did
+    when_made: '2020_2026'
+    ai_assisted: true
+    price_usd: 2.49
+    cost_snapshot: data/costs/2026-12-16-products.json
+    cost_key: digital
+  payload_sha256: 9f6182baba81da01271a11d150ca9220c8a20b39edca88dc3562c6f542b4913f
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[16].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-bingo/valentine-bingo-us-letter.pdf
+    file_sha256: a85c03a6e5cfc2b92eec940af0ab0e3a986f38724a3276c2bf469e0a9d6159ab
+    name: valentine-bingo-us-letter.pdf
+  payload_sha256: 5c64ddbadf7c350e04ff77a2ba90378dcbd1f3da7db585c94c2f98b69351638e
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[16].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-bingo/valentine-bingo-a4.pdf
+    file_sha256: ab5a7ff096b000ae65fcba1eff684bf3804c7fa718b7e9d17ae98a93060c7d9d
+    name: valentine-bingo-a4.pdf
+  payload_sha256: a9e536e960e9be667891622f0930d0413424d88c58e76947c359e9a5e3855125
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[16].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-bingo/images/valentine-bingo-01-hero.jpg
+    file_sha256: 3790c46f1b1e5b0db92ee24a74d34c5e43470ddd7fc8ca46f1bf0410cceabc85
+    rank: 1
+    alt_text: Valentine Bingo printable, cover and sample pages fanned out on a berry red background
+  payload_sha256: 2256a66bfde56a321e0fd7eaa0ff1de4ef0df90fc15530e078318ac8c333ce18
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[16].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-bingo/images/valentine-bingo-02-whats-inside.jpg
+    file_sha256: d530051dd354f80fbb19277705cc15881fd34a4348efdb35da24dd9754391cbb
+    rank: 2
+    alt_text: 'What you get with the Valentine Bingo printable: page previews and a checklist of contents'
+  payload_sha256: 9a6951e1c68abb3c40ac3a8c6b94def2db803dfcc65505815b534503012be7d2
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[16].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-bingo/images/valentine-bingo-03-close-up.jpg
+    file_sha256: 48e69a353273c6adb8eb98c2dfc1f1e77cc6a25e2463c381622dc0a545555535
+    rank: 3
+    alt_text: Close-up of two sample pages from the Valentine Bingo printable
+  payload_sha256: 200b779415de191a28c8a4fe3bdcea6a2e81c39f9613e0230fa7a4e5063e9df7
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[16].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-bingo/images/valentine-bingo-04-how-it-works.jpg
+    file_sha256: 8ac6c2efa0ed65c6eb1ef56127db9ad3dfc76a91f3e6f2279cd6747829857a13
+    rank: 4
+    alt_text: 'How it works: download the PDFs, print on Letter or A4, then play'
+  payload_sha256: 783766e37c460a6d981b05afc25c0cac58ad1cfbe7107cda955003101841759c
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[16].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-bingo/images/valentine-bingo-05-details.jpg
+    file_sha256: d951a542afbecf9b229f2d4f60fcdf97ed650403100f3e00ea57b77aa75946ff
+    rank: 5
+    alt_text: 'Details for the Valentine Bingo printable: page count, two PDF sizes, instant download'
+  payload_sha256: f26a65998cf98c3304a8ea76a3285620708df2b20d57e8da91d09397b7c63215
+- op: etsy_create_digital_listing
+  niche: valentines-printables
+  payload:
+    title: Valentine Word Search Printable, Kids Word Games, Word Scramble, Classroom Party Activity Sheets
+    description: 'Quiet Valentine''s fun for the class party or a rainy afternoon: an easy word search, a big one, a word
+      scramble, a Pick One game and an A to Z challenge, with answer keys.
+
+
+      WHAT YOU GET
+
+      • Easy word search (12 words)
+
+      • Big word search (18 words)
+
+      • Word scramble (12 words)
+
+      • Things I Love, A to Z
+
+      • Pick One game (10 pairs)
+
+      • Answer keys for all three puzzles
+
+      • 9 pages in each size
+
+      • 2 PDF files: US Letter (8.5 x 11 in) and A4
+
+
+      HOW IT WORKS
+
+      1. Buy and download the PDFs from your Etsy account (Purchases and reviews), or from the email Etsy sends you.
+
+      2. Print at home, at the library or at a copy shop. Regular paper works; cardstock is nicer for cards.
+
+      3. Cut where there are dashed lines. Print as many copies as your own class or family needs.
+
+
+      PLEASE NOTE
+
+      This is a digital download. Nothing will be shipped. Colors may vary slightly by printer. For personal, classroom and
+      single-office use; please don''t resell or share the files. Designed by the seller with AI-assisted tools (code-generated
+      layout); see shop policies.'
+    tags:
+    - word search kids
+    - kids valentine game
+    - word scramble
+    - classroom activity
+    - valentine puzzles
+    - kids activity sheets
+    - valentine worksheet
+    - valentines printable
+    - school party game
+    - valentine activity
+    - puzzles with answers
+    - valentine games kid
+    - instant download
+    taxonomy_id: 1350
+    who_made: i_did
+    when_made: '2020_2026'
+    ai_assisted: true
+    price_usd: 2.49
+    cost_snapshot: data/costs/2026-12-16-products.json
+    cost_key: digital
+  payload_sha256: e74f977d28220c958f07957d4392253e25e04d548556b5d0145b49dd5f9fd5ce
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[24].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-word-games/valentine-word-games-us-letter.pdf
+    file_sha256: 3f05d9af7dd2b98f53fb4ef6cbda344fbf004acd983232f739163a2d4eaba34e
+    name: valentine-word-games-us-letter.pdf
+  payload_sha256: 9916224408b2acc33ac7651c471b694b3a318625be2a55e274ff94b2882e3ab2
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[24].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-word-games/valentine-word-games-a4.pdf
+    file_sha256: f7651cb4d261be7539bd5e5c83f1fac99ed0aa050c604b1b38191d689b02e101
+    name: valentine-word-games-a4.pdf
+  payload_sha256: 416ac6941279bdda6bf2410a8993dfb4404c901209e86e7ef2df68d7d671d127
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[24].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-word-games/images/valentine-word-games-01-hero.jpg
+    file_sha256: 69acb96ad3253d263a4288cd5ce85ebdf32b9260eb965dcf5905f9d793b59ae1
+    rank: 1
+    alt_text: Valentine Word Games printable, cover and sample pages fanned out on a berry red background
+  payload_sha256: 9fa89fa6e45e1591a60a6aca4d1b6c30c711ea4018b5978e200df30f9ca345ef
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[24].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-word-games/images/valentine-word-games-02-whats-inside.jpg
+    file_sha256: 9ae1b5d615a32254ff1c002305e9ba9675e88db75f4c7cc31514f9d040bd4f4b
+    rank: 2
+    alt_text: 'What you get with the Valentine Word Games printable: page previews and a checklist of contents'
+  payload_sha256: 3d292981d4dba53679c90ef517709b4b140aaeb1a6e411e550b313b34533f592
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[24].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-word-games/images/valentine-word-games-03-close-up.jpg
+    file_sha256: 2b7ef15565b60c41b1a9dc88d310a3078bc48c0fa8778e50aaa16f81e770f896
+    rank: 3
+    alt_text: Close-up of two sample pages from the Valentine Word Games printable
+  payload_sha256: 09d51638d806f89a54597b9276070ce916849d3fb92c873802b1bffce0085d76
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[24].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-word-games/images/valentine-word-games-04-how-it-works.jpg
+    file_sha256: 8ac6c2efa0ed65c6eb1ef56127db9ad3dfc76a91f3e6f2279cd6747829857a13
+    rank: 4
+    alt_text: 'How it works: download the PDFs, print on Letter or A4, then play'
+  payload_sha256: fe74185563e07c45fe1f910e4bc9792a59b18d5d2da2e56f3c08003c4222769d
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[24].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-word-games/images/valentine-word-games-05-details.jpg
+    file_sha256: 4588bb54cde5f30de284c65ccbb59e60d123fb27f3d037a6356314b87a0108e7
+    rank: 5
+    alt_text: 'Details for the Valentine Word Games printable: page count, two PDF sizes, instant download'
+  payload_sha256: 1415103d2fbb81556e1e71e6d6d4d27e9a50dd456d2d0578a911bddad0a7b963
+- op: etsy_create_digital_listing
+  niche: valentines-printables
+  payload:
+    title: Couples Conversation Cards Printable, Questions for Two, Valentines Day Gift, 48 Cards
+    description: 'Forty-eight warm, easy questions for a dinner out or a night in. Draw a card, both answer, and find out
+      something new about the person you know best.
+
+
+      WHAT YOU GET
+
+      • 48 conversation cards (8 per page)
+
+      • 8 blank cards for your own questions
+
+      • Light and family-friendly
+
+      • 8 pages in each size
+
+      • 2 PDF files: US Letter (8.5 x 11 in) and A4
+
+
+      HOW IT WORKS
+
+      1. Buy and download the PDFs from your Etsy account (Purchases and reviews), or from the email Etsy sends you.
+
+      2. Print at home, at the library or at a copy shop. Regular paper works; cardstock is nicer for cards.
+
+      3. Cut where there are dashed lines. Print as many copies as your own class or family needs.
+
+
+      PLEASE NOTE
+
+      This is a digital download. Nothing will be shipped. Colors may vary slightly by printer. For personal, classroom and
+      single-office use; please don''t resell or share the files. Designed by the seller with AI-assisted tools (code-generated
+      layout); see shop policies.'
+    tags:
+    - couples cards
+    - couples questions
+    - conversation cards
+    - couples game
+    - valentines gift him
+    - valentines gift her
+    - questions for two
+    - anniversary gift
+    - couple questions
+    - romantic gift
+    - couples card game
+    - gift for couple
+    - instant download
+    taxonomy_id: 1350
+    who_made: i_did
+    when_made: '2020_2026'
+    ai_assisted: true
+    price_usd: 2.99
+    cost_snapshot: data/costs/2026-12-16-products.json
+    cost_key: digital
+  payload_sha256: 4ae6d93db3192a171fc8595a1a991740e4f26aac2db7332190d59a88cf5e261d
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[32].listing_id
+    path: assets/digital/2026-12-16-valentines/couples-conversation-cards/couples-conversation-cards-us-letter.pdf
+    file_sha256: 7370fd57dedc31c374b5a856581e3fee1243c4dc2e75df32fc43839fa8c3d717
+    name: couples-conversation-cards-us-letter.pdf
+  payload_sha256: 5651025e5d21db176865de2fa09b02a3076f712f28c16e6093f8900d209f8343
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[32].listing_id
+    path: assets/digital/2026-12-16-valentines/couples-conversation-cards/couples-conversation-cards-a4.pdf
+    file_sha256: 88a6083b7dc7835c10645423f8e904cbd3f11ea49e14f25f4d7c211aab005110
+    name: couples-conversation-cards-a4.pdf
+  payload_sha256: e6e08adc29bafda8ad1df8b8f0652d04db764d49030467d080a08d5a10b29bbc
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[32].listing_id
+    path: assets/digital/2026-12-16-valentines/couples-conversation-cards/images/couples-conversation-cards-01-hero.jpg
+    file_sha256: a4a992a97599c9050a5a60e75f3d564d8112dd3e554bca7bf0dd607450101c59
+    rank: 1
+    alt_text: Couples Conversation Cards printable, cover and sample pages fanned out on a berry red background
+  payload_sha256: ffb86fd913e496dddb867a19a411ae9970d1da1453b21f2c1dccf1a3ae7bc7f5
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[32].listing_id
+    path: assets/digital/2026-12-16-valentines/couples-conversation-cards/images/couples-conversation-cards-02-whats-inside.jpg
+    file_sha256: 1a474c0193ab8be06fe591fcc362cbcf458b7a5a1582ef488f0215aeded90f8b
+    rank: 2
+    alt_text: 'What you get with the Couples Conversation Cards printable: page previews and a checklist of contents'
+  payload_sha256: 8af6451300b4ac81645ff6162ee5167002284f9d1b32be25132c0ddf0b613e5c
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[32].listing_id
+    path: assets/digital/2026-12-16-valentines/couples-conversation-cards/images/couples-conversation-cards-03-close-up.jpg
+    file_sha256: 85bd082975158cdae344a07bc019ad23602356218d6bc2835e2cb03c41f09d74
+    rank: 3
+    alt_text: Close-up of two sample pages from the Couples Conversation Cards printable
+  payload_sha256: 26acdfa6d7bd586caab406d6388db83947fc944f83e390cb33d67e42abab05a8
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[32].listing_id
+    path: assets/digital/2026-12-16-valentines/couples-conversation-cards/images/couples-conversation-cards-04-how-it-works.jpg
+    file_sha256: 8ac6c2efa0ed65c6eb1ef56127db9ad3dfc76a91f3e6f2279cd6747829857a13
+    rank: 4
+    alt_text: 'How it works: download the PDFs, print on Letter or A4, then play'
+  payload_sha256: 4e68dd4773564fcc9822d929b805638fb3a33da2b22f03028ea9d7df0bcfa2cc
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[32].listing_id
+    path: assets/digital/2026-12-16-valentines/couples-conversation-cards/images/couples-conversation-cards-05-details.jpg
+    file_sha256: 0d416464997fe9fdce5ef35c1d791c58f392f2b59c95a7239f561d83dde58b21
+    rank: 5
+    alt_text: 'Details for the Couples Conversation Cards printable: page count, two PDF sizes, instant download'
+  payload_sha256: 6a6039b4ed10d14d3d71638cc8e306c66cfc6f831abbf63064fcb1c5693b0de2
+- op: etsy_create_digital_listing
+  niche: valentines-printables
+  payload:
+    title: Valentine Scavenger Hunt Printable, Kids Treasure Hunt Clues, Indoor Valentines Day Game
+    description: 'Turn a small Valentine treat into a morning adventure: twelve rhyming clues lead from the fridge to the
+      bookshelf to the finish. Works in any home, and the hiding guide does the thinking for you.
+
+
+      WHAT YOU GET
+
+      • 12 rhyming clue cards
+
+      • Hiding guide for grown-ups
+
+      • How-to page
+
+      • 4 pages in each size
+
+      • 2 PDF files: US Letter (8.5 x 11 in) and A4
+
+
+      HOW IT WORKS
+
+      1. Buy and download the PDFs from your Etsy account (Purchases and reviews), or from the email Etsy sends you.
+
+      2. Print at home, at the library or at a copy shop. Regular paper works; cardstock is nicer for cards.
+
+      3. Cut where there are dashed lines. Print as many copies as your own class or family needs.
+
+
+      PLEASE NOTE
+
+      This is a digital download. Nothing will be shipped. Colors may vary slightly by printer. For personal, classroom and
+      single-office use; please don''t resell or share the files. Designed by the seller with AI-assisted tools (code-generated
+      layout); see shop policies.'
+    tags:
+    - valentine hunt
+    - scavenger hunt clues
+    - kids treasure hunt
+    - valentine game kids
+    - indoor treasure hunt
+    - valentines morning
+    - rhyming clues
+    - valentine surprise
+    - kids valentine gift
+    - family valentine
+    - valentines printable
+    - treasure hunt kids
+    - instant download
+    taxonomy_id: 1350
+    who_made: i_did
+    when_made: '2020_2026'
+    ai_assisted: true
+    price_usd: 2.49
+    cost_snapshot: data/costs/2026-12-16-products.json
+    cost_key: digital
+  payload_sha256: 6b85fde8edd08adda5c487ec206b270e08af5803f7561cc358749333fc1d95d7
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[40].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-scavenger-hunt/valentine-scavenger-hunt-us-letter.pdf
+    file_sha256: dbb5cdd43575002a9cc963ab85665d8af6df705748e0ee07eee53167a29bff12
+    name: valentine-scavenger-hunt-us-letter.pdf
+  payload_sha256: 578151eae16fde91a831c6242f3eb5c85a05fa3c47a93d49511cc7cdb2b2368e
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[40].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-scavenger-hunt/valentine-scavenger-hunt-a4.pdf
+    file_sha256: 05ae82b3d780964a32c9bc0250deaa33ae7a478687c203f5d1e52b97b1a0ef32
+    name: valentine-scavenger-hunt-a4.pdf
+  payload_sha256: 52ad00f4581349b173843d59bc6695d6084ce46ec73c6f34f9b3f4c3f9a25943
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[40].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-scavenger-hunt/images/valentine-scavenger-hunt-01-hero.jpg
+    file_sha256: 0b3bfb6de5fb6d582412df93320ea6c34c69b0d4cafcf4a465ef0a8af17ec99d
+    rank: 1
+    alt_text: Valentine Scavenger Hunt printable, cover and sample pages fanned out on a berry red background
+  payload_sha256: 45e98aece1e87bb1405719a73daef96b95ccfa5c35f36031a9ed0a8d203036b9
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[40].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-scavenger-hunt/images/valentine-scavenger-hunt-02-whats-inside.jpg
+    file_sha256: cd57e61398a1e432cb9fa37c5945b4fbc7f9a815807504ee099dd1b36d353993
+    rank: 2
+    alt_text: 'What you get with the Valentine Scavenger Hunt printable: page previews and a checklist of contents'
+  payload_sha256: 4783b931a539485a54e0c11a883bce57ebe3e5615c4148cfd5596ca10c42751d
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[40].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-scavenger-hunt/images/valentine-scavenger-hunt-03-close-up.jpg
+    file_sha256: 217e25b00f369c6a876838b254754d407caee08de5fc455181ca607a70445f84
+    rank: 3
+    alt_text: Close-up of two sample pages from the Valentine Scavenger Hunt printable
+  payload_sha256: 752a0d212c640aa8a162ef48b2f0de1bddb0d4ef4bc751e8b8bcf9248bca8863
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[40].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-scavenger-hunt/images/valentine-scavenger-hunt-04-how-it-works.jpg
+    file_sha256: 8ac6c2efa0ed65c6eb1ef56127db9ad3dfc76a91f3e6f2279cd6747829857a13
+    rank: 4
+    alt_text: 'How it works: download the PDFs, print on Letter or A4, then play'
+  payload_sha256: 99ccc9c120674d0119e9f8a741284aec42c4b01cf409464be8ee5abd5fa08480
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[40].listing_id
+    path: assets/digital/2026-12-16-valentines/valentine-scavenger-hunt/images/valentine-scavenger-hunt-05-details.jpg
+    file_sha256: 77737fd700576d1b1574e827d4419954dfbc9721d699f815df15d12f7e0faf0f
+    rank: 5
+    alt_text: 'Details for the Valentine Scavenger Hunt printable: page count, two PDF sizes, instant download'
+  payload_sha256: 8f53a4003234d514056983956156ffdf7c948abd7dd17ea2d807713309d3c27b
+- op: etsy_create_digital_listing
+  niche: valentines-printables
+  payload:
+    title: Kids Valentine Party Bundle Printable, Classroom Cards, Bingo, Word Search, Scavenger Hunt
+    description: 'Everything for the class party or a Valentine''s afternoon at home in one download: the exchange cards,
+      a bingo game for the whole room, quiet puzzles and a clue hunt.
+
+
+      WHAT YOU GET
+
+      • Classroom Valentine Cards: 48 cards plus blanks
+
+      • Valentine Bingo: 30 picture cards and calling cards
+
+      • Valentine Word Games: 2 word searches, scramble, answer keys
+
+      • Valentine Scavenger Hunt: 12 rhyming clues
+
+      • 40 pages in each size
+
+      • 2 PDF files: US Letter (8.5 x 11 in) and A4
+
+
+      HOW IT WORKS
+
+      1. Buy and download the PDFs from your Etsy account (Purchases and reviews), or from the email Etsy sends you.
+
+      2. Print at home, at the library or at a copy shop. Regular paper works; cardstock is nicer for cards.
+
+      3. Cut where there are dashed lines. Print as many copies as your own class or family needs.
+
+
+      PLEASE NOTE
+
+      This is a digital download. Nothing will be shipped. Colors may vary slightly by printer. For personal, classroom and
+      single-office use; please don''t resell or share the files. Designed by the seller with AI-assisted tools (code-generated
+      layout); see shop policies.'
+    tags:
+    - valentine bundle
+    - kids valentine party
+    - classroom valentines
+    - valentine bingo
+    - word search kids
+    - scavenger hunt clues
+    - valentine party game
+    - class party games
+    - valentines printable
+    - room parent ideas
+    - valentine games kid
+    - school valentines
+    - instant download
+    taxonomy_id: 1350
+    who_made: i_did
+    when_made: '2020_2026'
+    ai_assisted: true
+    price_usd: 6.99
+    cost_snapshot: data/costs/2026-12-16-products.json
+    cost_key: digital
+  payload_sha256: f241d8d97e6e35a9b6e553909fd96e5fa7d5b902f5f6d6d6dff7f09874987115
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[48].listing_id
+    path: assets/digital/2026-12-16-valentines/kids-valentine-party-bundle/kids-valentine-party-bundle-us-letter.pdf
+    file_sha256: 23034b0cd378d5f56327aaed6f423b5f10d3f408b656162d6d7f9de06723ee0c
+    name: kids-valentine-party-bundle-us-letter.pdf
+  payload_sha256: 9eab6671c9610bac0bde3e1af22c94d95a78e8b047f590db030022586b680a09
+- op: etsy_upload_file
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[48].listing_id
+    path: assets/digital/2026-12-16-valentines/kids-valentine-party-bundle/kids-valentine-party-bundle-a4.pdf
+    file_sha256: b2f3eca5e09b4b28ec92dc8882ab88cdca15d0fcc627fc15bb4cb1b6ac9ca156
+    name: kids-valentine-party-bundle-a4.pdf
+  payload_sha256: 71b32b7d23f2f707cb3ae9b93fd612ff9dcf93b95c39471522917dc3d77d1742
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[48].listing_id
+    path: assets/digital/2026-12-16-valentines/kids-valentine-party-bundle/images/kids-valentine-party-bundle-01-hero.jpg
+    file_sha256: 165ceeb55d6f3459759031b683acd35ee823844d2f4d61dd42ee3e77cfd2f7f0
+    rank: 1
+    alt_text: Kids Valentine Party Bundle printable, cover and sample pages fanned out on a berry red background
+  payload_sha256: 785fcedf4ba336558d40070d0e5857492d0cea9ec50f997f85a08a99221c72b1
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[48].listing_id
+    path: assets/digital/2026-12-16-valentines/kids-valentine-party-bundle/images/kids-valentine-party-bundle-02-whats-inside.jpg
+    file_sha256: dc8ec60827cff9c3c6ba030ce07207b803d17e4d476562ed69b3f00d974f1f3f
+    rank: 2
+    alt_text: 'What you get with the Kids Valentine Party Bundle printable: page previews and a checklist of contents'
+  payload_sha256: d74889808403f5741a3e9decd2398acb6e696cb2bde357dca5d8b3c2f1a0fff4
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[48].listing_id
+    path: assets/digital/2026-12-16-valentines/kids-valentine-party-bundle/images/kids-valentine-party-bundle-03-close-up.jpg
+    file_sha256: d19a43fcc26e8ae2117bca3f20c4fe9ddae783e3b42457b2f10c67921d0a19d8
+    rank: 3
+    alt_text: Close-up of two sample pages from the Kids Valentine Party Bundle printable
+  payload_sha256: fb79db56fcc3fc161f22cd8d4aadb4c13c396a85b4c18dc0aa0e846883cc5020
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[48].listing_id
+    path: assets/digital/2026-12-16-valentines/kids-valentine-party-bundle/images/kids-valentine-party-bundle-04-how-it-works.jpg
+    file_sha256: 8ac6c2efa0ed65c6eb1ef56127db9ad3dfc76a91f3e6f2279cd6747829857a13
+    rank: 4
+    alt_text: 'How it works: download the PDFs, print on Letter or A4, then play'
+  payload_sha256: 9b7ce4d58de506dc1b30b2a02a87e3ffe2b0b6dd73709176659511689b6734fd
+- op: etsy_upload_image
+  niche: valentines-printables
+  payload:
+    listing_id: $ref:ops[48].listing_id
+    path: assets/digital/2026-12-16-valentines/kids-valentine-party-bundle/images/kids-valentine-party-bundle-05-details.jpg
+    file_sha256: 763269bbd28cc654e4ec1976a30b8fd486b0eb1cc08920f0f425a4b52f32a9b0
+    rank: 5
+    alt_text: 'Details for the Kids Valentine Party Bundle printable: page count, two PDF sizes, instant download'
+  payload_sha256: 73a81672c74bce1fe2b49c597adf45782c222d1d8de863c4e753707e1ee94063
