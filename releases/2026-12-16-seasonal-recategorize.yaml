@@ -1,0 +1,112 @@
+manifest_id: 2026-12-16-seasonal-recategorize
+created_at: '2026-12-16T01:59:48Z'
+created_by: claude
+summary: 'Move the 13 Christmas and New Year listings out of Etsy''s Planner Templates category. The 2026-11-26 in-place update
+  replaced their content but not their category, so Etsy kept filing party games as planners. Category ids read from live
+  competitor listings on 2026-12-16: Party Games 1350, Templates 1874. No content, price or state change.'
+owner_minutes_estimate: 0
+ops:
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601781885
+    taxonomy_id: 1350
+    reason: '''Christmas Trivia Game Printable, 40 Questions with Answers, '' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: 5ea51692007eb49e147ed2feb1a0f956e48af7536093b6a508231118b6404714
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601782191
+    taxonomy_id: 1350
+    reason: '''Christmas Bingo Printable, 30 Picture Cards, Kids Classroom '' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: a9b1ef2994f4eb0654a2ab0f82a20b3e2f8d2fa43d148f6cf8370b1c131fbebf
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601807284
+    taxonomy_id: 1350
+    reason: '''White Elephant Gift Exchange Game Printable, Rules Sign, Num'' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: 80b090c5d49b8a1135e76ba98305e59546f3bee94ab55e52e142de6165f82503
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601807452
+    taxonomy_id: 1350
+    reason: '''Secret Santa Questionnaire Printable Kit, Wish List Form, Na'' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: 5da5e926615c776896bf9beab99acaf5d6316f071023ee4aa07bd9de75c724cf
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601807590
+    taxonomy_id: 1874
+    reason: '''Letter to Santa Printable Kit, Fill In Letter, Reply from Sa'' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Templates'
+  payload_sha256: ef1bc70615e41d3e7efd0e1d797f6983821debeab56f6936b3f871f679ab4fc6
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601807662
+    taxonomy_id: 1350
+    reason: '''Left Right Christmas Game Printable, Gift Exchange Story, Pa'' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: 7dc0e6c3ff27d63cf7db948f8b6fd9184a8f27d553951d0805330d2b50a860f8
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601807752
+    taxonomy_id: 1350
+    reason: '''Christmas Charades Game Printable, 72 Cards, Family Holiday '' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: ee9e2753ad14844b669384e8170a7b73e0a46b194c8b19bf09c8a1b0d6254f8f
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601035546
+    taxonomy_id: 1874
+    reason: '''Christmas Gift Certificate Printable, Fill In Gift Voucher, '' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Templates'
+  payload_sha256: 68ef1655d55f0c221fabcf51269d551c1092731a87dff29bb4dacec33ad5574a
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601781508
+    taxonomy_id: 1350
+    reason: '''New Years Eve Games Printable, NYE Party Game Pack, Trivia, '' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: 5dfc5b8f538c0f39d0ce4030ddac1bbc21f411704d9001199fed3a3be0b0e3ed
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601807886
+    taxonomy_id: 1350
+    reason: '''Christmas Word Search Printable, Kids Word Games, Word Scram'' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: 6e6a06795e029ac28fc08218c44b25a79c2b7e394f23233d7404a3d7af8a6bb5
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601756001
+    taxonomy_id: 1350
+    reason: '''Christmas Dinner Games Printable, This or That, Conversation'' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: 35804a923f88a161c670c9c3ba419c0f505e6b4db1d9a7df63897032024ea239
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601781681
+    taxonomy_id: 1350
+    reason: '''New Years Eve Kids Activities Printable, Countdown Bags Tags'' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: 63af94e856303bb9cf45f7db6da58634864609d9a355b54608ed4134f60f3f01
+- op: etsy_update_taxonomy
+  niche: seasonal-party-games
+  payload:
+    listing_id: 4601808366
+    taxonomy_id: 1350
+    reason: '''Christmas Party Games Bundle Printable, 7 Family Games, Triv'' was left in Planner Templates (12476) by the
+      2026-11-26 in-place update; move to Party Games'
+  payload_sha256: 869b69f095519b3c0b8f499ce523683932243314c1b6ac9a7ba95d54c1b17d8e

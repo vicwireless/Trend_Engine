@@ -52,6 +52,7 @@
               "etsy_update_price",
               "etsy_deactivate_listing",
               "etsy_update_listing",
+              "etsy_update_taxonomy",
               "printify_create_product",
               "printify_publish",
               "pinterest_create_pin",

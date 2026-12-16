@@ -1,0 +1,122 @@
+{
+  "as_of": "2026-12-16",
+  "source": "Etsy search results pages read through the Firecrawl etsy-search provider (third-party scrape of public search pages, US view). NOT Etsy Marketplace Insights or the Etsy Open API; prices and badges are as displayed on the day. No sales figures.",
+  "queries": [
+    {
+      "query": "printable classroom valentine cards kids",
+      "cards": 60,
+      "ads": 6,
+      "organic_shops": 54,
+      "price_median": 3.49,
+      "price_p25": 2.33,
+      "price_p75": 4.99,
+      "discounted_share": 0.52,
+      "badges": {},
+      "median_review_count": 182,
+      "badged_examples": []
+    },
+    {
+      "query": "valentine bingo printable",
+      "cards": 60,
+      "ads": 16,
+      "organic_shops": 43,
+      "price_median": 2.42,
+      "price_p25": 1.68,
+      "price_p75": 3.5,
+      "discounted_share": 0.73,
+      "badges": {
+        "Popular now": 1
+      },
+      "median_review_count": 688,
+      "badged_examples": [
+        {
+          "title": "30 Christmas Bingo Cards, Printable Christmas Bingo For Kids Christmas Party Game, Christm",
+          "price": 1.31,
+          "badges": [
+            "Popular now"
+          ],
+          "reviews": 14700
+        }
+      ]
+    },
+    {
+      "query": "printable love coupons",
+      "cards": 60,
+      "ads": 24,
+      "organic_shops": 35,
+      "price_median": 3.62,
+      "price_p25": 2.17,
+      "price_p75": 5.28,
+      "discounted_share": 0.61,
+      "badges": {
+        "Popular now": 9,
+        "Bestseller": 3,
+        "Etsy\u2019s Pick": 2
+      },
+      "median_review_count": 290,
+      "badged_examples": [
+        {
+          "title": "Love Coupons, Anniversary Gift, Love Coupons Template, Gift for Her, Gift for Him, Persona",
+          "price": 3.5,
+          "badges": [
+            "Popular now"
+          ],
+          "reviews": 38
+        },
+        {
+          "title": "Printable Love Coupon Book - Customizable Valentine's Day Gift Vouchers (Digital Download)",
+          "price": 4.62,
+          "badges": [
+            "Popular now"
+          ],
+          "reviews": 332
+        },
+        {
+          "title": "Retro Editable Coupon Template, Last Minute Gift, Printable Birthday Coupons, Coupon Book ",
+          "price": 1.7,
+          "badges": [
+            "Popular now"
+          ],
+          "reviews": 4700
+        },
+        {
+          "title": "Printable Love Coupons Book for Her for Him, Customizable Valentines Day Coupon, Gift for ",
+          "price": 7.31,
+          "badges": [
+            "Bestseller"
+          ],
+          "reviews": 181
+        },
+        {
+          "title": "Printable Love Coupon Book - Customizable Valentine's Day Gift Vouchers (Digital Download)",
+          "price": 4.62,
+          "badges": [
+            "Popular now"
+          ],
+          "reviews": 332
+        },
+        {
+          "title": "Love Coupon Printable Digital Download Book Husband Boo Wife Present Idea Customizable Aff",
+          "price": 0.88,
+          "badges": [
+            "Bestseller"
+          ],
+          "reviews": 342
+        }
+      ]
+    },
+    {
+      "query": "valentines party games printable",
+      "cards": 60,
+      "ads": 5,
+      "organic_shops": 54,
+      "price_median": 3.99,
+      "price_p25": 2.5,
+      "price_p75": 5.99,
+      "discounted_share": 0.51,
+      "badges": {},
+      "median_review_count": 607.0,
+      "badged_examples": []
+    }
+  ]
+}

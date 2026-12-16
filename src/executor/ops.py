@@ -181,6 +181,21 @@ def etsy_deactivate_listing(p: dict, ctx: Context) -> dict:
     return _set_state(p, ctx, "inactive")
 
 
+def etsy_update_taxonomy(p: dict, ctx: Context) -> dict:
+    """Move an existing listing to another Etsy category. Nothing else about the listing changes.
+
+    Added 2026-12-16: etsy_update_listing replaced the content of 13 planner listings but left them in
+    the Planner Templates category, so Etsy kept filing party games as planners."""
+    lid = p["listing_id"]
+    before = ctx.etsy.get_json(f"listings/{lid}")
+    ctx.etsy.request("PATCH", f"shops/{ctx.etsy_shop}/listings/{lid}", data={"taxonomy_id": p["taxonomy_id"]})
+    rb = ctx.etsy.get_json(f"listings/{lid}")
+    ok = rb.get("taxonomy_id") == p["taxonomy_id"] and rb.get("state") == before.get("state")
+    return {"result": {"listing_id": lid}, "readback_ok": ok,
+            "readback": {"taxonomy_id": rb.get("taxonomy_id"), "taxonomy_id_before": before.get("taxonomy_id"),
+                         "state": rb.get("state"), "state_before": before.get("state")}}
+
+
 def etsy_update_price(p: dict, ctx: Context) -> dict:
     lid = p["listing_id"]
     inv = ctx.etsy.get_json(f"listings/{lid}/inventory")
@@ -262,8 +277,10 @@ def etsy_update_listing(p: dict, ctx: Context) -> dict:
             ctx.etsy.request("DELETE", f"shops/{shop}/listings/{lid}/images/{im['listing_image_id']}")
 
     # 3. Text.
-    ctx.etsy.request("PATCH", f"shops/{shop}/listings/{lid}",
-                     data={"title": p["title"], "description": p["description"], "tags": ",".join(p["tags"])})
+    text = {"title": p["title"], "description": p["description"], "tags": ",".join(p["tags"])}
+    if p.get("taxonomy_id"):   # a different product usually belongs in a different Etsy category
+        text["taxonomy_id"] = p["taxonomy_id"]
+    ctx.etsy.request("PATCH", f"shops/{shop}/listings/{lid}", data=text)
 
     # 4. Price (single-offering digital listings; every offering gets the new price).
     inv = ctx.etsy.get_json(f"listings/{lid}/inventory")
@@ -291,7 +308,8 @@ def etsy_update_listing(p: dict, ctx: Context) -> dict:
                 "tags": len(tags), "files": files, "image_count": len(images), "url": rb.get("url")}
     ok = (title == p["title"] and _etsy_price(rb) == round(p["price_usd"], 2) and rb.get("state") == want_state
           and rb.get("listing_type") == "download" and tags == sorted(p["tags"])
-          and files == sorted(f["name"] for f in p["files"]) and sorted(images) == sorted(new_image_ids))
+          and files == sorted(f["name"] for f in p["files"]) and sorted(images) == sorted(new_image_ids)
+          and (not p.get("taxonomy_id") or rb.get("taxonomy_id") == p["taxonomy_id"]))
     return {"result": {"listing_id": lid, "listing_file_ids": new_file_ids, "listing_image_ids": new_image_ids,
                        "url": rb.get("url")},
             "readback_ok": ok, "readback": readback}
@@ -376,6 +394,7 @@ OPS: dict[str, Callable[[dict, Context], dict]] = {
     "etsy_update_price": etsy_update_price,
     "etsy_deactivate_listing": etsy_deactivate_listing,
     "etsy_update_listing": etsy_update_listing,
+    "etsy_update_taxonomy": etsy_update_taxonomy,
     "printify_create_product": printify_create_product,
     "printify_publish": printify_publish,
     "pinterest_create_pin": pinterest_create_pin,
